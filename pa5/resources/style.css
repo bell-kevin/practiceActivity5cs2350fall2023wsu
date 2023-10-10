@@ -1,0 +1,254 @@
+/*
+color scheme:
+Dark blue:
+Lighest blue #336078
+Ligher blue #19475F
+Dark blue #083045
+Darker blue #021E2D
+Darkest blue #001018
+
+Yellow:
+Lightest Yellow #FFF2BF
+Lighter Yellow #FFEA96
+Yellow #EED369
+Darker Yellow #CDB041
+Darkest Yellow AA8E21
+*/
+
+
+@font-face {
+  font-family: lora;
+  src: url(lora.ttf);
+}
+
+/* Set box-sizing for all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Define column classes */
+.col-1 {
+  width: 8.33333%; /* 1/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-2 {
+  width: 16.66667%; /* 2/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-3 {
+  width: 25%; /* 3/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-4 {
+  width: 33.33333%; /* 4/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-5 {
+  width: 41.66667%; /* 5/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-6 {
+  width: 50%; /* 6/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-7 {
+  width: 58.33333%; /* 7/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-8 {
+  width: 66.66667%; /* 8/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-9 {
+  width: 75%; /* 9/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-10 {
+  width: 83.33333%; /* 10/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-11 {
+  width: 91.66667%; /* 11/12 */
+  float: left;
+  padding: 15px;
+}
+
+.col-12 {
+  width: 100%; /* 12/12 */
+  float: left;
+  padding: 15px;
+}
+
+/* Clear floats for row */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+body {
+  background: #021E2D url(stardust.png);
+  font-family: lora;
+  color: #EED369;
+  margin: 0;
+  padding: 24px 48px;
+}
+
+a:link, a:visited {
+  color: #FFF2BF;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #CDB041;
+  text-decoration: underline;
+}
+
+h1 {
+  text-align: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #CDB041;
+}
+
+header {
+  box-sizing: border-box;
+  height: 180px;
+  background: url(science.png) repeat-x center;
+  padding-top: 60px;
+  margin-left: -48px;
+  margin-right: -48px;
+  margin-bottom: 24px;
+}
+
+header p {
+  height: 82px;
+  width: 420px;
+  background-color: #021E2D;
+  color: #FFF2BF;
+  font-size: 46px;
+  line-height: 82px;
+  text-align: center;
+  margin: auto;
+  border-radius: 86px;
+  font-weight: bold;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+nav a:link, nav a:visited {
+  font-size: 16px;
+  font-weight: bold;
+  display: block;
+  height: 46px;
+  line-height: 46px;
+  width: 160px;
+  border: 2px #021E2D solid;
+  text-align: center;
+  color: #021E2D;
+  text-decoration: none;
+  border-radius: 24px;
+  background-color: #FFF2BF;
+}
+
+nav a:hover {
+  background-color: #FFEA96;
+  color: #001018;
+}
+
+/* Style the sections in the main area */
+main section {
+  background-color: #021E2D;
+  border: 1px solid #19475F;
+  box-shadow: 4px 4px 12px #19475F, -4px -4px 12px #19475F;
+  border-radius: 12px;
+  margin: 48px 0;
+  padding: 12px;
+  transition: box-shadow 1s;
+}
+
+/* Style sections in the main area when hovered */
+main section:hover {
+  box-shadow: 8px 8px 24px #336078, -8px -8px 24px #336078;
+}
+
+/* Style links in the main area */
+main section a:link,
+main section a:visited,
+main section a:hover,
+main section a:active {
+  text-decoration: none;
+  color: #EED369;
+}
+
+/* Style h2 inside sections in the main area */
+main section h2 {
+  padding-top: 24px;
+}
+
+/* Style images inside sections in the main area */
+main section img {
+  float: left;
+  margin-right: 24px;
+  margin-bottom: 18px;
+  clear: both;
+}
+
+/* Style paragraphs inside sections in the main area */
+main section p {
+  clear: both;
+}
+
+/* Style the h2, h3, and hr in the aside area */
+aside h2 {
+  text-align: center;
+}
+
+aside h3 {
+  padding: 12px;
+}
+
+aside hr {
+  width: 80%;
+  border: 3px solid #EED369;
+  border-style: outset;
+  border-radius: 3px;
+}
+
+/* Style the images and paragraph in the footer area */
+footer img {
+  margin: 24px;
+}
+
+footer p {
+  font-size: 1.2em;
+}
+
+
+
+
